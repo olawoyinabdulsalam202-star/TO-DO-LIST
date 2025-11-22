@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header-row">
+      <h2>To-Do List</h2>
+
+      <!-- Dark Mode Toggle -->
+      <label class="switch">
+        <input type="checkbox" id="darkToggle">
+        <span class="slider round"></span>
+      </label>
+    </div>
+
+    <div class="notification" id="notification"></div>
+
+    <div class="input-row">
+      <input placeholder="Todo name" class="js-name-input">
+      <input type="date" class="js-due-date-input">
+
+      <!-- Category Select -->
+      <select class="js-category">
+        <option value="General">General</option>
+        <option value="School">School</option>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+      </select>
+
+      <button class="add-btn" onclick="addTodo()">Add</button>
+    </div>
+
+    <div class="js-todo-list"></div>
+  </div>
+
+
+  <!-- Sound effects -->
+  <audio id="sound-add" src="sounds/add.mp3"></audio>
+  <audio id="sound-delete" src="sounds/delete.mp3"></audio>
+  <audio id="sound-edit" src="sounds/edit.mp3"></audio>
+  <audio id="sound-alert" src="sounds/alert.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
